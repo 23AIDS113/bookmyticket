@@ -1,0 +1,19 @@
+{
+  "name": "bookmy_show",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "postinstall": "npm install --prefix server && npm install --prefix client",
+    "dev": "npm run dev --prefix server",
+    "client": "npm start --prefix client",
+    "server": "npm run dev --prefix server"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "mongodb": "^7.0.0"
+  }
+}
